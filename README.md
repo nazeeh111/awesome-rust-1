@@ -588,6 +588,7 @@ A curated list of awesome Rust frameworks, libraries and software.
 * [malisper/pgrust](https://github.com/malisper/pgrust) - Postgres rewritten in Rust, now faster than Postgres and Clickhouse
 * [HelixDB/helix-db](https://github.com/HelixDB/helix-db) - HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.
 * [cberner/redb](https://github.com/cberner/redb) - An embedded key-value database in pure Rust
+* [DurableStore](https://github.com/nazeeh111/DurableStore) - Embedded key-value store in Rust with atomic batches, checksummed recovery and a single writer
 * [deuxfleurs-org/garage](https://github.com/deuxfleurs-org/garage) - (Mirror) S3-compatible object store for small self-hosted geo-distributed deployments. Main repo: https://git.deuxfleurs.fr/Deuxfleurs/garage
 * [slatedb/slatedb](https://github.com/slatedb/slatedb) - A cloud native embedded storage engine built on object storage.
 * [gluesql/gluesql](https://github.com/gluesql/gluesql) - GlueSQL is quite sticky. It sticks to anything.
